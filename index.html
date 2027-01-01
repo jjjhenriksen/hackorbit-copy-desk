@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copy Desk · Five sources, one claim</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+<header class="mast"><span>Copy Desk</span></header>
+<div class="screen-reader-only"><h1>Five sources, one claim</h1></div>
+<div class="desk">
+<section class="draft" aria-label="Headline audit">
+<form id="headline-form">
+<label for="headline">Working headline</label>
+<div class="input-row"><textarea id="headline" rows="2" required maxlength="240" autocomplete="off"></textarea><button class="primary" id="audit-button">Check headline</button></div>
+</form>
+<div class="samples"><label for="samples">Try a preset</label> <select id="samples"></select><span id="mode" role="status"></span></div>
+<p id="notice" role="status" hidden></p>
+<div class="timeline-wrap" id="timeline-wrap">
+<nav class="editions" id="editions" aria-label="Evidence timeline"></nav>
+<section class="timeline-popup" id="evidence" aria-labelledby="edition-source" role="region" hidden>
+<header class="popup-header"><h2 id="edition-source" tabindex="-1"></h2><button id="close-evidence" type="button" aria-label="Close evidence">×</button></header>
+<p class="trail-summary" id="edition-note"></p>
+<div class="evidence-inner">
+<section id="first-draft-reports" aria-labelledby="trail-title">
+<h2 id="trail-title">Reports in the first draft</h2>
+<p class="deck">Select a report to see how it traces back to the East mill pilot.</p>
+<div class="lineage">
+<div id="reports"></div><svg aria-hidden="true" viewBox="0 0 62 260" preserveAspectRatio="none"><path d="M0 26H16Q32 26 32 43V117Q32 130 46 130H59M0 78H17Q32 78 32 94M0 130H59M0 182H17Q32 182 32 166M0 234H16Q32 234 32 217V144Q32 130 46 130M53 124L60 130L53 136" fill="none" stroke="currentColor" stroke-width="1.25" vector-effect="non-scaling-stroke"/></svg>
+<span class="root">East mill pilot</span>
+</div>
+<p id="path" aria-live="polite"></p>
+<details class="expert"><summary>What did the university verify?</summary><p>Only East’s metres of cloth. That independently checks the denominator, not East’s meter readings or company-wide water use.</p></details>
+<details class="comparison" id="comparison">
+<summary>What if you only read the reports?</summary>
+<p>This model sees the reports, but not their shared origin, underlying logs, or the correction.</p>
+<button id="compare" type="button">Check using only these reports</button>
+<p id="baseline" role="status"></p>
+</details>
+</section>
+<div id="calculation"></div>
+<div class="metrics" id="metrics" aria-label="Other available measurements"></div>
+<section aria-labelledby="ledger-title">
+<h2 class="ledger-heading" id="ledger-title">Records available at this deadline</h2>
+<p class="deck">Two comparable 30-day periods, P1 and P2.</p>
+<div id="ledger"></div>
+</section>
+</div>
+</section>
+</div>
+<section class="verdict" id="result" aria-live="polite"></section>
+</section>
+</div>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
