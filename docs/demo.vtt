@@ -25,76 +25,77 @@ but twenty percent more water
 in total. We don't have West's readings yet.
 
 6
-00:00:20.833 --> 00:00:25.161
-Open the first deadline on the timeline. The
-newsletter points to a news
+00:00:20.833 --> 00:00:25.603
+At the first stop, the newsletter leads to a
+news article, then a
 
 7
-00:00:25.161 --> 00:00:29.489
-article, then a press release, then the same
-East Mill pilot. Five reports,
+00:00:25.603 --> 00:00:30.373
+press release, then the East Mill pilot. All
+five reports trace back to
 
 8
-00:00:29.489 --> 00:00:31.153
-one source for the claim.
+00:00:30.373 --> 00:00:31.473
+that one source.
 
 9
-00:00:31.633 --> 00:00:37.052
+00:00:31.933 --> 00:00:37.352
 Give the local model only those five reports,
 and it accepts the forty
 
 10
-00:00:37.052 --> 00:00:39.553
+00:00:37.352 --> 00:00:39.853
 percent headline. Agreement isn't independent
 evidence.
 
 11
-00:00:40.033 --> 00:00:44.973
+00:00:40.333 --> 00:00:45.273
 At eight fifty-six, West's first log arrives.
 Now we can compare both mills.
 
 12
-00:00:44.973 --> 00:00:49.913
+00:00:45.273 --> 00:00:50.213
 Their combined water use dropped from twenty
 thousand litres to sixteen thousand. That's
 
 13
-00:00:49.913 --> 00:00:50.673
+00:00:50.213 --> 00:00:50.973
 twenty percent.
 
 14
-00:00:51.133 --> 00:00:55.388
-Three minutes later, West corrects its
-reading. The old log stays visible, but
+00:00:51.433 --> 00:00:55.756
+The correction puts the drop at five percent.
+West's revised reading brings the
 
 15
-00:00:55.388 --> 00:00:59.642
-it's no longer used. The corrected total is
-nineteen thousand litres. Across both
+00:00:55.756 --> 00:01:00.078
+two-mill total to nineteen thousand litres.
+The old log is still visible, but
 
 16
-00:00:59.642 --> 00:01:01.933
-mills, the actual drop was five percent.
+00:01:00.078 --> 00:01:02.073
+the audit no longer uses it.
 
 17
-00:01:02.400 --> 00:01:06.623
-Try the same forty percent as a claim about
-East Mill's water per
+00:01:02.533 --> 00:01:06.725
+Now check a different headline: East Mill
+used forty percent less water per
 
 18
-00:01:06.623 --> 00:01:10.846
-metre. The local model reads the new
-headline. Code checks the arithmetic and
+00:01:06.725 --> 00:01:10.916
+metre of cloth. The local model interprets
+the wording. Our code verifies it
 
 19
-00:01:10.846 --> 00:01:13.120
-the records. This time, the claim holds.
+00:01:10.916 --> 00:01:13.173
+against the records. This time, it's
+supported.
 
 20
-00:01:13.600 --> 00:01:18.311
+00:01:13.633 --> 00:01:18.344
 Copy Desk shows an editor what they can
 publish now, why, and what
 
 21
-00:01:18.311 --> 00:01:19.760
+00:01:18.344 --> 00:01:19.793
 would change their mind.
